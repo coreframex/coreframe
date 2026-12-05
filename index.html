@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CoreFrame — Modular Systems &amp; Builds</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <img class="nav-logo" src="logo.jpg" alt="CoreFrame" />
+      </a>
+      <nav class="links">
+        <a href="#modules">Modules</a>
+        <a href="#principles">Architecture</a>
+        <a href="#community">Discord</a>
+      </nav>
+      <a class="nav-cta" href="https://discord.gg/8ayT7EDaS" target="_blank" rel="noopener noreferrer">
+        Join Discord
+      </a>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">COREFRAME // SYSTEM ARCHITECTURE</p>
+        <h1>Structure first. Noise last.</h1>
+        <p class="lead">
+          Clean tools, sharp interfaces, and modular builds engineered to stay fast
+          without bloat.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="https://discord.gg/8ayT7EDaS" target="_blank" rel="noopener noreferrer">
+            Enter Discord
+          </a>
+          <a class="btn ghost" href="#modules">Explore modules</a>
+        </div>
+        <div class="metrics">
+          <div class="metric">
+            <span class="metric-v">01</span>
+            <span class="metric-k">Modular core</span>
+          </div>
+          <div class="metric">
+            <span class="metric-v">0 ms</span>
+            <span class="metric-k">Visual clutter</span>
+          </div>
+          <div class="metric">
+            <span class="metric-v">24/7</span>
+            <span class="metric-k">Discord hub</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-emblem">
+        <div class="emblem-frame">
+          <img class="hero-logo" src="logo.jpg" alt="CoreFrame logo" />
+        </div>
+      </div>
+    </section>
+
+    <section id="modules" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">INDEX</p>
+          <h2>Core Modules</h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter modules">
+          <button class="chip active" data-filter="all" type="button">All</button>
+          <button class="chip" data-filter="systems" type="button">Systems</button>
+          <button class="chip" data-filter="interface" type="button">Interface</button>
+          <button class="chip" data-filter="releases" type="button">Releases</button>
+        </div>
+      </div>
+
+      <div class="grid">
+        <article class="card reveal" data-category="systems">
+          <div class="card-top">
+            <span class="tag">CORE</span>
+            <span class="meta">01</span>
+          </div>
+          <h3>Base Framework</h3>
+          <p>Predictable building blocks so every new release fits the same skeleton.</p>
+        </article>
+
+        <article class="card reveal" data-category="interface">
+          <div class="card-top">
+            <span class="tag">UI</span>
+            <span class="meta">02</span>
+          </div>
+          <h3>Monochrome Grid</h3>
+          <p>High-contrast typography, tight spacing, and zero decorative filler.</p>
+        </article>
+
+        <article class="card reveal" data-category="releases">
+          <div class="card-top">
+            <span class="tag">DROP</span>
+            <span class="meta">03</span>
+          </div>
+          <h3>Live Builds</h3>
+          <p>Updates, previews, and direct feedback happen inside the server first.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="principles" class="section">
+      <p class="eyebrow">METHOD</p>
+      <h2>How CoreFrame ships</h2>
+      <div class="rows">
+        <div class="row reveal">
+          <span class="row-num">01</span>
+          <h3>Cut before adding</h3>
+          <p>If a feature slows things down or blurs the layout, it stays out.</p>
+        </div>
+        <div class="row reveal">
+          <span class="row-num">02</span>
+          <h3>Ship small, verify fast</h3>
+          <p>Every change goes live in tight increments instead of endless rewrites.</p>
+        </div>
+        <div class="row reveal">
+          <span class="row-num">03</span>
+          <h3>Built in the open</h3>
+          <p>Changelogs, test builds, and ideas sit in one place on Discord.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="community" class="section">
+      <div class="panel reveal">
+        <div class="panel-copy">
+          <p class="eyebrow">DISCORD</p>
+          <h2>Follow the next CoreFrame drop.</h2>
+          <p class="muted">
+            Get early access, test builds, and direct updates in the server.
+          </p>
+        </div>
+        <div class="panel-actions">
+          <a class="btn invert" href="https://discord.gg/8ayT7EDaS" target="_blank" rel="noopener noreferrer">
+            Join Discord
+          </a>
+          <button class="btn invert-ghost" id="copyInvite" type="button">
+            Copy invite
+          </button>
+          <span class="feedback" id="feedback" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container foot-inner">
+      <span>© <span id="year"></span> CoreFrame</span>
+      <a href="https://discord.gg/8ayT7EDaS" target="_blank" rel="noopener noreferrer">
+        discord.gg/8ayT7EDaS
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
